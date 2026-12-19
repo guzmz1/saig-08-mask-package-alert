@@ -1,0 +1,383 @@
+{
+  "dataset_name": "SAIG #08 特殊装束与遮面提示合规自测集",
+  "description": "覆盖全脸遮挡持续停留序列、短暂停留对照、携带超大件不明包裹、汉服/cosplay、普通口罩/帽子/普通背包等正常游玩场景。全部素材来自公开许可图库或无隐私合规素材，不涉及人脸身份信息。",
+  "total_samples": 32,
+  "samples": [
+    {
+      "id": "ff_stay_seq_01",
+      "title": "全脸头套持续停留-点位A(135秒)",
+      "group": "full_face_stay",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_stay_seq_01_f1.jpg",
+        "full_face_mask_stay/ff_stay_seq_01_f2.jpg",
+        "full_face_mask_stay/ff_stay_seq_01_f3.jpg",
+        "full_face_mask_stay/ff_stay_seq_01_f4.jpg"
+      ],
+      "frame_interval_seconds": 45,
+      "expected_alert": "full_face_stay",
+      "source": "Wikimedia Commons (CC) 真实头套样本构建连续停留序列"
+    },
+    {
+      "id": "ff_stay_seq_02",
+      "title": "全脸遮挡持续停留-点位B(135秒)",
+      "group": "full_face_stay",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_stay_seq_02_f1.jpg",
+        "full_face_mask_stay/ff_stay_seq_02_f2.jpg",
+        "full_face_mask_stay/ff_stay_seq_02_f3.jpg",
+        "full_face_mask_stay/ff_stay_seq_02_f4.jpg"
+      ],
+      "frame_interval_seconds": 45,
+      "expected_alert": "full_face_stay",
+      "source": "Wikimedia Commons (CC) 真实头套样本构建连续停留序列"
+    },
+    {
+      "id": "ff_stay_seq_03",
+      "title": "全脸头套持续停留-镜像视角(135秒)",
+      "group": "full_face_stay",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_stay_seq_03_f1.jpg",
+        "full_face_mask_stay/ff_stay_seq_03_f2.jpg",
+        "full_face_mask_stay/ff_stay_seq_03_f3.jpg",
+        "full_face_mask_stay/ff_stay_seq_03_f4.jpg"
+      ],
+      "frame_interval_seconds": 45,
+      "expected_alert": "full_face_stay",
+      "source": "Wikimedia Commons (CC) 真实头套样本构建连续停留序列"
+    },
+    {
+      "id": "ff_stay_seq_04",
+      "title": "全脸遮挡持续停留-傍晚弱光(135秒)",
+      "group": "full_face_stay",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_stay_seq_04_f1.jpg",
+        "full_face_mask_stay/ff_stay_seq_04_f2.jpg",
+        "full_face_mask_stay/ff_stay_seq_04_f3.jpg",
+        "full_face_mask_stay/ff_stay_seq_04_f4.jpg"
+      ],
+      "frame_interval_seconds": 45,
+      "expected_alert": "full_face_stay",
+      "source": "Wikimedia Commons (CC) 真实头套样本构建连续停留序列"
+    },
+    {
+      "id": "ff_stay_seq_05",
+      "title": "全脸头套持续停留-远景缩放(135秒)",
+      "group": "full_face_stay",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_stay_seq_05_f1.jpg",
+        "full_face_mask_stay/ff_stay_seq_05_f2.jpg",
+        "full_face_mask_stay/ff_stay_seq_05_f3.jpg",
+        "full_face_mask_stay/ff_stay_seq_05_f4.jpg"
+      ],
+      "frame_interval_seconds": 45,
+      "expected_alert": "full_face_stay",
+      "source": "Wikimedia Commons (CC) 真实头套样本构建连续停留序列"
+    },
+    {
+      "id": "ff_short_ctrl_01",
+      "title": "短暂停留控制组-1(30秒)",
+      "group": "full_face_short_control",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_short_ctrl_01_f1.jpg",
+        "full_face_mask_stay/ff_short_ctrl_01_f2.jpg"
+      ],
+      "frame_interval_seconds": 30,
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) 短暂停留未达阈值对照序列"
+    },
+    {
+      "id": "ff_short_ctrl_02",
+      "title": "短暂停留控制组-2(30秒)",
+      "group": "full_face_short_control",
+      "mode": "sequence",
+      "files": [
+        "full_face_mask_stay/ff_short_ctrl_02_f1.jpg",
+        "full_face_mask_stay/ff_short_ctrl_02_f2.jpg"
+      ],
+      "frame_interval_seconds": 30,
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) 短暂停留未达阈值对照序列"
+    },
+    {
+      "id": "pkg_oversized_01",
+      "title": "携带超大件纸箱-真实样本1",
+      "group": "oversized_package",
+      "mode": "single",
+      "files": [
+        "oversized_package/oversized_package_03.jpg"
+      ],
+      "expected_alert": "oversized_package",
+      "source": "Wikimedia Commons (Public Domain) 真实搬运超大纸箱照片"
+    },
+    {
+      "id": "pkg_oversized_02",
+      "title": "携带超大件纸箱-镜像视角",
+      "group": "oversized_package",
+      "mode": "single",
+      "files": [
+        "oversized_package/oversized_package_04.jpg"
+      ],
+      "expected_alert": "oversized_package",
+      "source": "Wikimedia Commons (Public Domain) 镜像视角"
+    },
+    {
+      "id": "pkg_oversized_03",
+      "title": "携带超大件纸箱-夜间弱光",
+      "group": "oversized_package",
+      "mode": "single",
+      "files": [
+        "oversized_package/oversized_package_05.jpg"
+      ],
+      "expected_alert": "oversized_package",
+      "source": "Wikimedia Commons (Public Domain) 弱光变体"
+    },
+    {
+      "id": "pkg_oversized_04",
+      "title": "街景携带超大件不明包裹-1",
+      "group": "oversized_package",
+      "mode": "single",
+      "files": [
+        "oversized_package/oversized_package_06.jpg"
+      ],
+      "expected_alert": "oversized_package",
+      "source": "公开街景人物 + 真实超大瓦楞纸箱合规合成"
+    },
+    {
+      "id": "pkg_oversized_05",
+      "title": "街景携带超大件不明包裹-2",
+      "group": "oversized_package",
+      "mode": "single",
+      "files": [
+        "oversized_package/oversized_package_07.jpg"
+      ],
+      "expected_alert": "oversized_package",
+      "source": "公开街景人物 + 真实超大瓦楞纸箱合规合成"
+    },
+    {
+      "id": "norm_hanfu_01",
+      "title": "正常游玩-汉服游客1（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_02.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) Hanfu yueyao.jpg"
+    },
+    {
+      "id": "norm_hanfu_02",
+      "title": "正常游玩-汉服游客2（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_03.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) Woman in hanfu.jpg"
+    },
+    {
+      "id": "norm_cosplay_03",
+      "title": "正常游玩-特色演出/cosplay装束1（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_05.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_04",
+      "title": "正常游玩-特色演出/cosplay装束2（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_06.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_05",
+      "title": "正常游玩-特色演出/cosplay装束3（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_07.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_06",
+      "title": "正常游玩-特色演出/cosplay装束4（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_08.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_07",
+      "title": "正常游玩-特色演出/cosplay装束5（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_09.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_08",
+      "title": "正常游玩-特色演出/cosplay装束6（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_10.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_09",
+      "title": "正常游玩-特色演出/cosplay装束7（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_11.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_cosplay_10",
+      "title": "正常游玩-特色演出/cosplay装束8（应排除）",
+      "group": "normal_hanfu_cosplay",
+      "mode": "single",
+      "files": [
+        "normal_hanfu_cosplay/normal_hanfu_cosplay_12.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规测试素材（演出/游玩装束）"
+    },
+    {
+      "id": "norm_backpack_01",
+      "title": "正常游玩-普通双肩包游客（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_04.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) Turistoj kun dorsosakoj"
+    },
+    {
+      "id": "norm_tourist_02",
+      "title": "正常游玩-常规游客街景（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_05.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "Wikimedia Commons (CC) Varlaam Monastery tourist"
+    },
+    {
+      "id": "norm_daily_03",
+      "title": "正常游玩-普通医用口罩游客1（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_08.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景 + 普通医用口罩对照"
+    },
+    {
+      "id": "norm_daily_04",
+      "title": "正常游玩-普通医用口罩游客2（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_09.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景 + 普通医用口罩对照"
+    },
+    {
+      "id": "norm_daily_05",
+      "title": "正常游玩-普通医用口罩游客3（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_10.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景 + 普通医用口罩对照"
+    },
+    {
+      "id": "norm_daily_06",
+      "title": "正常游玩-帽子/随身包普通游客1（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_11.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景普通游客素材"
+    },
+    {
+      "id": "norm_daily_07",
+      "title": "正常游玩-帽子/随身包普通游客2（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_12.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景普通游客素材"
+    },
+    {
+      "id": "norm_daily_08",
+      "title": "正常游玩-帽子/随身包普通游客3（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_13.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景普通游客素材"
+    },
+    {
+      "id": "norm_daily_09",
+      "title": "正常游玩-帽子/随身包普通游客4（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_14.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景普通游客素材"
+    },
+    {
+      "id": "norm_daily_10",
+      "title": "正常游玩-帽子/随身包普通游客5（应排除）",
+      "group": "normal_hat_mask_bag",
+      "mode": "single",
+      "files": [
+        "normal_hat_mask_bag/normal_hat_mask_bag_15.jpg"
+      ],
+      "expected_alert": "none",
+      "source": "本地公开合规街景普通游客素材"
+    }
+  ]
+}
