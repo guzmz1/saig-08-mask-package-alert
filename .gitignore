@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Local model weights (large binaries, stored locally for offline inference)
+models/*.pt
+models/**/*.pt
+models/*.onnx
+
+# Runtime database and uploaded/cropped images
+data/app.db
+data/app.db-*
+data/crops/*
+!data/crops/.gitkeep
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Logs & temporary files
+*.log
+.DS_Store
+Thumbs.db
