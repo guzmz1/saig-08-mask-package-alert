@@ -1,0 +1,16 @@
+services:
+  special-attire-mask-prompt:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: saig08-special-attire-mask-prompt
+    ports:
+      - "8008:8008"
+    volumes:
+      - ./models:/app/models:ro
+      - ./data:/app/data
+      - ./dataset:/app/dataset:ro
+    environment:
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+    restart: unless-stopped
